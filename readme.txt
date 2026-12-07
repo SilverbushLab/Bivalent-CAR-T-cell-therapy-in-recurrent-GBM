@@ -4,7 +4,7 @@ Data availability
 
 	Raw data are protected to preserve patient privacy. Processed data can be downloaded from GEO with accession code GSE296419. Processed data are available in the form of counts  (processed for ambient RNA correction and empty droplet removal with Cellbender 0.3.0, .h5 file), contigs containing TCR clonotype data (csv.gz), per-cell annotation files, and fully annotated analysis-ready Seurat objects (.csv.gz). Counts and TCR clonotype data are available individually for each sample. Seurat objects are available as Supplementary .rds files and are labelled according to sample type. Note that the Infusion Product sample for Patient 14 is in Seurat object (.rds). Bulk RNA sequencing data are also in supplementary files: as raw counts (GSE296419_FFPE_bulkRNA_raw_counts.tsv.gz) and TPM (GSE296419_FFPE_bulkRNA_tpm_gene_symbol_id_dedup.tsv.gz). 
 
-	GEO link: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9543458
+	GEO link: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE296419
 
 	Seurat objects:
 	CSF Seurat object: GSE296419_CSF_seurat_final.rds
